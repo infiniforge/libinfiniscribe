@@ -1,6 +1,6 @@
 # Runtime capabilities — scribe
 
-Updated 2026-11-07.
+Updated 2026-11-12.
 
 ## Linked dependencies
 
@@ -33,6 +33,13 @@ binary-looking data. MIME and extension hints alone do not make an unknown file 
 Use existing Stream sources, positional I/O, owned outputs and typed processors;
 do not duplicate decoders in consumers.
 
+The `scribe.source.ansi`, `scribe.source.xpm` and `scribe.source.xcf` handlers
+advertise explicit unparsed text-view alternatives while retaining each format's
+normal MIME identity. ANSI source is marked with `sourceMode=ansi` so the text
+viewer can preserve escape sequences visibly; XPM and XCF alternatives use
+`sourceMode=plain`. These handlers provide a backup presentation, not image
+decoding or format validation.
+
 ## Limits
 
 Office/ODF/MOBI/RTF/FB2 are bounded read-only reading views; stock CSV editing remains only for delimited tables. PDF requires Android and a local seekable file. Font rendering requires Android, separate from portable table inspection. DRM remains unsupported. Stream pipeline registrations currently include text decoding and table parse/format, reusing the facade negotiators.
@@ -52,7 +59,7 @@ tests invoke actual services/parsers rather than scripted success responses.
 
 ## New format modules
 
-New document, text, spreadsheet, font, and structured-text handlers must validate content with their parser or encoding checks, then expose source-derived metadata through `MetadataCapabilityHandler`. For text, encoding and decoded length are useful facts; for documents, report only parsed structure and fields. Follow the shared [Stream conformance rule](../libinfinistream/CAPABILITIES.md#format-module-validation-and-metadata-requirements).
+New document, text, spreadsheet, font, and structured-text handlers must validate content with their parser or encoding checks, then expose source-derived metadata through `MetadataCapabilityHandler`. For text, encoding and decoded length are useful facts; for documents, report only parsed structure and fields. Follow the shared [Stream conformance rule](https://github.com/infiniforge/libinfinistream/blob/main/CAPABILITIES.md#format-module-validation-and-metadata-requirements).
 
 ## Host audit record
 

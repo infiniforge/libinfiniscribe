@@ -91,9 +91,3 @@ and separates the portable modules from the Android JSON backend. Public package
 are now `io.github.gretchycat.infiniscribe.reparse`. No published compatibility
 package is removed; the host and its local runtime harness are migrated together.
 Stream metadata/processor integration and portable tests are new library adapters.
-Original code is licensed under MIT; see LICENSE.md. Third-party components retain their own terms.
-
-SnakeYAML and TomlJ declare Apache-2.0; ANTLR runtime declares BSD-3-Clause.
-Dependency versions are pinned above. License texts are bundled under each
-module's `META-INF/libinfiniscribe` resources, with dependency notices. All are
-published JVM libraries; no native binary or prebuilt parser source is vendored.
