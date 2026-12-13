@@ -20,3 +20,4 @@ Reusable document, text, ebook, and format-processing backends.
 
 - [EPUB cover metadata](epub-covers.md).
 - [Font inspection and Android preview](font-preview.md).
+- [Original-code license scope](../LICENSE.md).
