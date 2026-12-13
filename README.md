@@ -27,7 +27,7 @@ Build the JVM module using JDK 17+ and Gradle 9.7.1: `./gradlew -PportableOnly :
 
 Source dependencies are pinned in `dependencies.lock.json` and fetched inside this checkout. No sibling source directories are used.
 
-Original-code licensing is pending owner selection; see LICENSE.md. No original implementation is rewritten or relicensed by this move.
+Original project code is MIT licensed within the scope recorded in [LICENSE.md](LICENSE.md). No original implementation is rewritten or relicensed by this move.
 
 ## Current boundary
 
@@ -177,3 +177,5 @@ journals, writable handles, recovery and publication belong to Store/the host.
 ## Separation audit update
 
 The standard ZIP resource expansion helper required by document viewers is part of scribe-office. It has no dependency on Store or Vault. Android wrappers are included by default, independently of SDK discovery. Use `-PportableOnly` for SDK-free JVM builds; missing SDK configuration must not hide Android modules from composite consumers.
+
+[Documentation index](docs/README.md) · [Development guidance](AGENTS.md) · [License](LICENSE.md).

@@ -1,6 +1,6 @@
 # Source provenance
 
-Original implementations and history: [gretchycat/infinifolder at 9233495](https://github.com/gretchycat/infinifolder/tree/9233495). Existing codecs/renderers are moved without rewriting algorithms; package names and notices are retained for compatibility. New adapters describe Stream inputs/actual outputs. Original-code license selection is pending (LICENSE.md).
+Original implementations and history: [gretchycat/infinifolder at 9233495](https://github.com/gretchycat/infinifolder/tree/9233495). Existing codecs/renderers are moved without rewriting algorithms; package names and notices are retained for compatibility. New adapters describe Stream inputs/actual outputs. The current original-code declaration is recorded in [LICENSE.md](LICENSE.md); extraction history below remains revision-specific.
 
 | Original path | New path | SHA-256 before move |
 | --- | --- | --- |
@@ -59,3 +59,9 @@ Android. The host's backend registry, imports and consumer call move with them.
 New integration supplies Stream processor descriptors, actual transformed metadata,
 complete-input guards and library-owned backend selection. See REPARSE.md for
 module boundaries, pinned dependencies, limits, license notices and verification.
+
+## Documentation audit — 2026-12-04
+
+The original-code license declaration was synchronized verbatim from this
+repository’s locally available `origin/main` revision `dfbf77bd22d71c7490614489f54321a78e4f390e`. No new license
+was selected and third-party grants/notices were not changed.
